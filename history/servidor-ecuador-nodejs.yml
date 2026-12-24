@@ -1,7 +1,7 @@
 url: http://38.165.231.40:5000/healthcheck
 status: up
 code: 200
-responseTime: 452
-lastUpdated: 2026-12-23T03:02:17.945Z
+responseTime: 390
+lastUpdated: 2026-12-24T02:59:27.243Z
 startTime: 2025-04-21T16:56:03.964Z
 generator: Upptime <https://github.com/upptime/upptime>
