@@ -1,7 +1,7 @@
 url: https://app.compliance.com.co/validador/apiPublica/healthChecks
-status: down
-code: 502
-responseTime: 63
-lastUpdated: 2026-12-23T21:37:02.288Z
+status: up
+code: 200
+responseTime: 57
+lastUpdated: 2026-12-24T01:55:18.834Z
 startTime: 2025-04-15T16:41:43.309Z
 generator: Upptime <https://github.com/upptime/upptime>
