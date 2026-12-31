@@ -1,7 +1,7 @@
 url: https://app.compliance.com.co/validador/healthBatch/healthChecks/health
-status: up
-code: 200
-responseTime: 246
-lastUpdated: 2026-12-30T03:12:58.110Z
+status: down
+code: 502
+responseTime: 85
+lastUpdated: 2026-12-31T03:22:46.974Z
 startTime: 2025-04-15T16:41:42.823Z
 generator: Upptime <https://github.com/upptime/upptime>
